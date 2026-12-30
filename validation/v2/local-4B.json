@@ -1,0 +1,68 @@
+{
+  "006": {
+    "Data quality": [
+      "D",
+      "D"
+    ],
+    "Identification": [
+      "D",
+      "D"
+    ],
+    "Hard money": [
+      "D",
+      "D"
+    ],
+    "Austrian economics": [
+      "D",
+      "D"
+    ],
+    "Bitcoin": [
+      "A",
+      "B"
+    ]
+  },
+  "007": {
+    "Data quality": [
+      "A",
+      "B"
+    ],
+    "Identification": [
+      "A",
+      "B"
+    ],
+    "Hard money": [
+      "A",
+      "B"
+    ],
+    "Austrian economics": [
+      "B",
+      "B"
+    ],
+    "Bitcoin": [
+      "A",
+      "D"
+    ]
+  },
+  "008": {
+    "Data quality": [
+      "D",
+      "D"
+    ],
+    "Identification": [
+      "D",
+      "D"
+    ],
+    "Hard money": [
+      "D",
+      "D"
+    ],
+    "Austrian economics": [
+      "D",
+      "D"
+    ],
+    "Bitcoin": [
+      "D",
+      "D"
+    ]
+  }
+}

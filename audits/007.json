@@ -1,0 +1,266 @@
+{
+  "groups": [
+    {
+      "group": "all",
+      "age": "\u226435",
+      "component_gap": 0.0,
+      "net_position": -42.6
+    },
+    {
+      "group": "all",
+      "age": "36\u201345",
+      "component_gap": 1.7763568394002505e-15,
+      "net_position": -10.1
+    },
+    {
+      "group": "all",
+      "age": "46\u201355",
+      "component_gap": 8.881784197001252e-16,
+      "net_position": 2.3
+    },
+    {
+      "group": "all",
+      "age": "56\u201365",
+      "component_gap": 0.0,
+      "net_position": 15.2
+    },
+    {
+      "group": "all",
+      "age": "66\u201375",
+      "component_gap": 3.552713678800501e-15,
+      "net_position": 19.4
+    },
+    {
+      "group": "all",
+      "age": ">75",
+      "component_gap": 0.0,
+      "net_position": 30.6
+    },
+    {
+      "group": "poor",
+      "age": "\u226435",
+      "component_gap": 7.105427357601002e-15,
+      "net_position": -36.6,
+      "printed": 14.4,
+      "indexing": 0.2,
+      "computed": 14.400977854517617,
+      "mirror": -23.743198507624694,
+      "within_bound": true
+    },
+    {
+      "group": "poor",
+      "age": "36\u201345",
+      "component_gap": 0.0,
+      "net_position": -33.8,
+      "printed": 13.3,
+      "indexing": 4.0,
+      "computed": 13.29926370171299,
+      "mirror": -21.92677894966433,
+      "within_bound": true
+    },
+    {
+      "group": "poor",
+      "age": "46\u201355",
+      "component_gap": 0.0,
+      "net_position": -5.5,
+      "printed": 2.2,
+      "indexing": 0.6,
+      "computed": 2.164081371580516,
+      "mirror": -3.567966988850705,
+      "within_bound": true
+    },
+    {
+      "group": "poor",
+      "age": "56\u201365",
+      "component_gap": 0.0,
+      "net_position": 7.5,
+      "printed": -2.9,
+      "indexing": -0.5,
+      "computed": -2.951020052155249,
+      "mirror": 4.865409530250961,
+      "within_bound": true
+    },
+    {
+      "group": "poor",
+      "age": "66\u201375",
+      "component_gap": 0.0,
+      "net_position": 17.5,
+      "printed": -6.9,
+      "indexing": -1.3,
+      "computed": -6.885713455028915,
+      "mirror": 11.352622237252243,
+      "within_bound": true
+    },
+    {
+      "group": "poor",
+      "age": ">75",
+      "component_gap": 0.0,
+      "net_position": 26.4,
+      "printed": -10.4,
+      "indexing": -1.0,
+      "computed": -10.387590583586476,
+      "mirror": 17.126241546483385,
+      "within_bound": true
+    },
+    {
+      "group": "middle",
+      "age": "\u226435",
+      "component_gap": 0.0,
+      "net_position": -114.0,
+      "printed": 44.9,
+      "indexing": 18.9,
+      "computed": 44.85550479275979,
+      "mirror": -73.95422485981462,
+      "within_bound": true
+    },
+    {
+      "group": "middle",
+      "age": "36\u201345",
+      "component_gap": 3.552713678800501e-15,
+      "net_position": -31.6,
+      "printed": 12.4,
+      "indexing": 5.8,
+      "computed": 12.433631153080784,
+      "mirror": -20.499592154124052,
+      "within_bound": true
+    },
+    {
+      "group": "middle",
+      "age": "46\u201355",
+      "component_gap": -8.881784197001252e-16,
+      "net_position": -4.8,
+      "printed": 1.9,
+      "indexing": 1.4,
+      "computed": 1.8886528333793595,
+      "mirror": -3.1138620993606154,
+      "within_bound": true
+    },
+    {
+      "group": "middle",
+      "age": "56\u201365",
+      "component_gap": 1.7763568394002505e-15,
+      "net_position": 14.0,
+      "printed": -5.5,
+      "indexing": -1.4,
+      "computed": -5.508570764023132,
+      "mirror": 9.082097789801795,
+      "within_bound": true
+    },
+    {
+      "group": "middle",
+      "age": "66\u201375",
+      "component_gap": 0.0,
+      "net_position": 25.2,
+      "printed": -9.9,
+      "indexing": -2.7,
+      "computed": -9.915427375241638,
+      "mirror": 16.34777602164323,
+      "within_bound": true
+    },
+    {
+      "group": "middle",
+      "age": ">75",
+      "component_gap": 0.0,
+      "net_position": 38.1,
+      "printed": -15.0,
+      "indexing": -2.6,
+      "computed": -14.991181864948667,
+      "mirror": 24.716280413674884,
+      "within_bound": true
+    },
+    {
+      "group": "rich",
+      "age": "\u226435",
+      "component_gap": 1.7763568394002505e-15,
+      "net_position": -14.0,
+      "printed": 5.5,
+      "indexing": 2.1,
+      "computed": 5.508570764023132,
+      "mirror": -9.082097789801795,
+      "within_bound": true
+    },
+    {
+      "group": "rich",
+      "age": "36\u201345",
+      "component_gap": 0.0,
+      "net_position": 3.8,
+      "printed": -1.5,
+      "indexing": -0.9,
+      "computed": -1.495183493091993,
+      "mirror": 2.4651408286604872,
+      "within_bound": true
+    },
+    {
+      "group": "rich",
+      "age": "46\u201355",
+      "component_gap": 0.0,
+      "net_position": 6.6,
+      "printed": -2.6,
+      "indexing": -1.6,
+      "computed": -2.596897645896619,
+      "mirror": 4.281560386620846,
+      "within_bound": true
+    },
+    {
+      "group": "rich",
+      "age": "56\u201365",
+      "component_gap": 0.0,
+      "net_position": 16.3,
+      "printed": -6.4,
+      "indexing": -2.4,
+      "computed": -6.413550246684076,
+      "mirror": 10.57415671241209,
+      "within_bound": true
+    },
+    {
+      "group": "rich",
+      "age": "66\u201375",
+      "component_gap": 0.0,
+      "net_position": 16.7,
+      "printed": -6.6,
+      "indexing": -2.9,
+      "computed": -6.5709379827990215,
+      "mirror": 10.83364522069214,
+      "within_bound": true
+    },
+    {
+      "group": "rich",
+      "age": ">75",
+      "component_gap": 0.0,
+      "net_position": 27.5,
+      "printed": -10.8,
+      "indexing": -4.7,
+      "computed": -10.820406857902581,
+      "mirror": 17.839834944253525,
+      "within_bound": true
+    }
+  ],
+  "offsets": [
+    {
+      "year": "1989",
+      "case": "surprise",
+      "net": -7.3,
+      "from_parts": -7.299999999999999
+    },
+    {
+      "year": "1989",
+      "case": "indexing",
+      "net": -2.2,
+      "from_parts": -2.2
+    },
+    {
+      "year": "2001",
+      "case": "surprise",
+      "net": -1.2,
+      "from_parts": -1.1999999999999993
+    },
+    {
+      "year": "2001",
+      "case": "indexing",
+      "net": 1.1,
+      "from_parts": 1.1
+    }
+  ],
+  "matched": 18,
+  "max_component_gap": 7.105427357601002e-15
+}

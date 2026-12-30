@@ -6,19 +6,30 @@ We check specific claims from published economics research, show the calculation
 
 | Audit | What the evidence supports | Scope |
 |---|---|---|
+| [008 · Debt and negative real rates](audits/008.md) | Six complete country rows reconcile. Japan’s subperiods imply 15 negative-rate years versus 18 for the full interval. | An unresolved table check and a separate US investor-return comparison. |
+| [007 · Who gains from surprise inflation?](audits/007.md) | All 18 simulated group estimates reconcile. Young borrowers and older savers can experience opposite effects. | Historical 1989 balance sheets, hypothetical inflation, no household microdata rerun. |
+| [006 · Can savers still afford the basket?](audits/006.md) | Cash lost purchasing power in 32 of 32 windows, bills in 13, gold in 12, BTC in 13 and an I bond proxy in 10. | US CPI-U, overlapping 12-month windows ending May 2022 to December 2024. |
 | [005 · Bitcoin, gold and USD](audits/005.md) | BTC had fewer losing one-year windows than gold, with deeper losses in the worst year. | US CPI and monthly averages, December 2014–December 2024. |
 | [004 · Credit booms and crises](audits/004.md) | Faster credit growth preceded more crises. The later investment reversal was uncertain. | Updated 18-economy panel. No identified monetary policy shock. |
 | [003 · Gold and industrial recovery](audits/003.md) | The earlier exit group accumulated 29.24 more log points of industrial growth over 1932–35. | Two groups from one interwar table. Selection into exit remains unresolved. |
 | [002 · Money growth and inflation](audits/002.md) | The chart gives r = 0.9504, falling to 0.8874 without the five fastest money growers. | Figure-to-table consistency, without original IMF data. |
 | [001 · Public debt and growth](#001--debt-and-growth) | A reconstructed negative mean becomes positive under a different sample and weighting scheme. | Two linked publications using one processed dataset. |
 
-[Next research questions · Five tests for fiat money](audits/agenda.md)
+[Research agenda · Five tests for fiat money](audits/agenda.md)
 
 ## External validation and release decision
 
-[Read the 96-paper evaluation](validation/README.md) · [Frozen thresholds](validation/protocol.md) · [Evaluation methods](validation/methods.md)
+[Latest validation · 192 new papers](validation/evidence.md) · [Earlier 96-paper test](validation/README.md) · [Scoring criteria](validation/protocol.md)
 
-The reviewers agreed in both answer orders on 39 of 96 papers. Only 21 of those 39 decisions matched the benchmark, including just one correct unanimous decision across 32 null findings. The external screen failed. The project remains limited to supervised work. No background agent is authorized to report conclusions about papers or authors.
+The new reviewers retrieve evidence from linked abstracts and can explicitly decline to infer a result. The first run accepted no cases. We retained the failure and tested another frozen design on a separate sample. Both models agreed across answer orders on 50 of 96 papers and matched the reference on 42 of those 50. Coverage (52.1%) and conditional accuracy (84.0%) fell short of the 70% and 90% thresholds. This evaluates selection and classification against external machine-curated labels. Numerical audits use separate, reproducible calculations. No agent runs unattended or publishes results.
+
+## Reproduce 006–008
+
+Install Python 3.14, pip, Git, curl and Poppler with pdftotext. Use the pinned Python packages with `python3 -m venv .venv` and `.venv/bin/python -m pip install -r requirements.lock`. Run `sh run-savers.sh`. This also retrieves inputs from 004 and 005 as needed. Review the [data terms](audits/004.md) first. The scripts verify hashes, recompute the three ledgers and graphics, and run a separate numerical cross-check of 006. Dynamic sources may change. Investigate mismatches before accepting a new data vintage. No investment account records enter the analysis.
+
+[Audit plan and original source fingerprints](audits/saver-plan.json) · [Calculations](savers.py) · [Second implementation](verify_savers.py) · [Reviewer decisions](validation/v3/decision.json)
+
+The I bond rates are hand-transcribed cohorts, while the two paper tables are read using layout-aware PDF extraction. Codex selected the questions, interpreted the sources, implemented the tests and drafted the reports. The local review models do not set the numerical results. For noncommercial evaluation, `sh run-evidence-review.sh` requires Apple Silicon and downloads both pinned MLX models and the benchmark. With the external data checkout in place, `python3 evidence_report.py` rescores the committed predictions without running a model.
 
 ## Reproduce 004 and 005
 
@@ -26,7 +37,7 @@ These are empirical extensions. The authors’ full replication packages were no
 
 Read the noncommercial terms and acknowledgments in [004](audits/004.md) and the input notes in [005](audits/005.md). Install the Python environment with `python3 -m venv .venv` and `.venv/bin/python -m pip install -r requirements.lock`. Then run `sh run-extensions.sh`. It fetches public data into the ignored .inputs folder and checks the frozen hashes. A changed source must be investigated before rerunning. [Research plan](audits/next-plan.json) · [Coverage change](audits/coverage.md) · [Code](extensions.py)
 
-The full test suite needs the debt, monetary and extension setup scripts, plus the external benchmark checkout. The optional model runs can be skipped when rescoring the saved predictions. Run `.venv/bin/python -m unittest -v` once local dependencies and inputs are available.
+The full test suite needs the debt, monetary, extension and savings setup scripts, plus the external benchmark checkout. The optional model runs can be skipped when rescoring the saved predictions. Run `.venv/bin/python -m unittest -v` once local dependencies and inputs are available.
 
 ## Reproduce 002 and 003
 

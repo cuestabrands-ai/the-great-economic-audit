@@ -1,0 +1,137 @@
+{
+  "exploratory_US": {
+    "initial_pct": 113.35766301489923,
+    "final_pct": 32.5,
+    "nominal_debt_multiple": 3.5928675042210587,
+    "nominal_gdp_multiple": 12.531663501559162,
+    "cpi_multiple": 4.406373635785646,
+    "gdp_over_cpi_multiple": 2.8439856756098254
+  },
+  "counts": {
+    "Australia": {
+      "full": 16,
+      "blocks": [
+        7,
+        1,
+        8
+      ],
+      "sum": 16
+    },
+    "Japan": {
+      "full": 18,
+      "blocks": [
+        5,
+        0,
+        10
+      ],
+      "sum": 15
+    },
+    "United Kingdom": {
+      "full": 24,
+      "blocks": [
+        11,
+        3,
+        10
+      ],
+      "sum": 24
+    },
+    "United States": {
+      "full": 18,
+      "blocks": [
+        7,
+        2,
+        9
+      ],
+      "sum": 18
+    },
+    "Argentina": {
+      "full": 34,
+      "blocks": [
+        11,
+        12,
+        11
+      ],
+      "sum": 34
+    },
+    "South Africa": {
+      "full": 14,
+      "blocks": [
+        6,
+        0,
+        8
+      ],
+      "sum": 14
+    },
+    "Sweden": {
+      "full": 20,
+      "blocks": [
+        6,
+        4,
+        10
+      ],
+      "sum": 20
+    }
+  },
+  "table4_means": [
+    9.75,
+    26.666666666666668,
+    17.416666666666668,
+    45.416666666666664
+  ],
+  "us": {
+    "bond_tr": {
+      "1945-1980": {
+        "years": 36,
+        "negative": 22,
+        "annualized": -1.8444434126655085
+      },
+      "1945-1956": {
+        "years": 12,
+        "negative": 8,
+        "annualized": -2.2244928145766063
+      },
+      "1957-1968": {
+        "years": 12,
+        "negative": 6,
+        "annualized": -0.1233503525830959
+      },
+      "1969-1980": {
+        "years": 12,
+        "negative": 8,
+        "annualized": -3.160926175845369
+      },
+      "1947-1980": {
+        "years": 34,
+        "negative": 21,
+        "annualized": -1.9486620862641746
+      }
+    },
+    "bill_rate": {
+      "1945-1980": {
+        "years": 36,
+        "negative": 12,
+        "annualized": -0.022238882977387853
+      },
+      "1945-1956": {
+        "years": 12,
+        "negative": 6,
+        "annualized": -2.3296470837074756
+      },
+      "1957-1968": {
+        "years": 12,
+        "negative": 2,
+        "annualized": 1.7068132045519269
+      },
+      "1969-1980": {
+        "years": 12,
+        "negative": 4,
+        "annualized": 0.5998695051700587
+      },
+      "1947-1980": {
+        "years": 34,
+        "negative": 10,
+        "annualized": 0.223918860995731
+      }
+    }
+  }
+}

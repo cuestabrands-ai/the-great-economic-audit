@@ -1,0 +1,67 @@
+{
+  "passed_screens": [
+    false,
+    false
+  ],
+  "hold": [
+    [
+      "006",
+      "Data quality"
+    ],
+    [
+      "006",
+      "Identification"
+    ],
+    [
+      "006",
+      "Hard money"
+    ],
+    [
+      "006",
+      "Austrian economics"
+    ],
+    [
+      "007",
+      "Data quality"
+    ],
+    [
+      "007",
+      "Identification"
+    ],
+    [
+      "007",
+      "Hard money"
+    ],
+    [
+      "007",
+      "Austrian economics"
+    ],
+    [
+      "007",
+      "Bitcoin"
+    ],
+    [
+      "008",
+      "Data quality"
+    ],
+    [
+      "008",
+      "Identification"
+    ],
+    [
+      "008",
+      "Hard money"
+    ],
+    [
+      "008",
+      "Austrian economics"
+    ],
+    [
+      "008",
+      "Bitcoin"
+    ]
+  ],
+  "human_review": "pending",
+  "autonomous_publication": false,
+  "automatic_discovery": false
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 980 600" width="980" height="600" font-family="Arial, sans-serif"><title>A price shock changes the value of debt</title><rect width="100%" height="100%" fill="#faf9f3"/>
+<text x="36" y="39" font-size="15" font-weight="700" text-anchor="start" fill="#00746b">THE GREAT ECONOMIC AUDIT     /     007</text>
+<line x1="36" y1="56" x2="944" y2="56" stroke="#142f32" stroke-width="2"/>
+<text x="36" y="103" font-size="32" font-weight="700" text-anchor="start" fill="#142f32">A price shock changes the value of debt</text>
+<text x="36" y="139" font-size="19" font-weight="400" text-anchor="start" fill="#586768">1989 US middle-class households, modeled transfer as a share of mean group net worth</text>
+<text x="245" y="192" font-size="16" font-weight="700" text-anchor="middle" fill="#a53c22">LOSS</text>
+<text x="685" y="192" font-size="16" font-weight="700" text-anchor="middle" fill="#00746b">GAIN</text>
+<line x1="400" y1="199" x2="400" y2="511" stroke="#142f32" stroke-width="1"/>
+<text x="36" y="232" font-size="20" font-weight="400" text-anchor="start" fill="#142f32">≤35</text>
+<line x1="400" y1="226" x2="848.5550479275979" y2="226" stroke="#00746b" stroke-width="18"/>
+<text x="858.5550479275979" y="232" font-size="19" font-weight="700" text-anchor="start" fill="#00746b">+44.9%</text>
+<text x="36" y="283" font-size="20" font-weight="400" text-anchor="start" fill="#142f32">36–45</text>
+<line x1="400" y1="277" x2="524.3363115308078" y2="277" stroke="#00746b" stroke-width="18"/>
+<text x="534.3363115308078" y="283" font-size="19" font-weight="700" text-anchor="start" fill="#00746b">+12.4%</text>
+<text x="36" y="334" font-size="20" font-weight="400" text-anchor="start" fill="#142f32">46–55</text>
+<line x1="400" y1="328" x2="418.8865283337936" y2="328" stroke="#00746b" stroke-width="18"/>
+<text x="428.8865283337936" y="334" font-size="19" font-weight="700" text-anchor="start" fill="#00746b">+1.9%</text>
+<text x="36" y="385" font-size="20" font-weight="400" text-anchor="start" fill="#142f32">56–65</text>
+<line x1="400" y1="379" x2="344.9142923597687" y2="379" stroke="#a53c22" stroke-width="18"/>
+<text x="334.9142923597687" y="385" font-size="19" font-weight="700" text-anchor="end" fill="#a53c22">-5.5%</text>
+<text x="36" y="436" font-size="20" font-weight="400" text-anchor="start" fill="#142f32">66–75</text>
+<line x1="400" y1="430" x2="300.8457262475836" y2="430" stroke="#a53c22" stroke-width="18"/>
+<text x="290.8457262475836" y="436" font-size="19" font-weight="700" text-anchor="end" fill="#a53c22">-9.9%</text>
+<text x="36" y="487" font-size="20" font-weight="400" text-anchor="start" fill="#142f32">&gt;75</text>
+<line x1="400" y1="481" x2="250.08818135051334" y2="481" stroke="#a53c22" stroke-width="18"/>
+<text x="240.08818135051334" y="487" font-size="19" font-weight="700" text-anchor="end" fill="#a53c22">-15.0%</text>
+<line x1="36" y1="532" x2="944" y2="532" stroke="#cdd6d2" stroke-width="1"/>
+<text x="36" y="566" font-size="17" font-weight="400" text-anchor="start" fill="#586768">Doepke &amp; Schneider (2006)   /   Full surprise scenario   /   Calculations from Table 1</text>
+</svg>

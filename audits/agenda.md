@@ -1,6 +1,6 @@
 # Five tests for fiat money
 
-**Research agenda · proposed 006–010.** We will test the strongest criticisms of discretionary money against plausible alternatives. These are research questions. None of the five studies below has been replicated here.
+**Research agenda · 006–010.** The original questions below guide the work. [006](006.md), [007](007.md) and [008](008.md) now have initial results. They cover selected comparisons and published tables. Household consumption microdata, debt portfolio weights and fiscal counterfactuals remain open. The last two projects are proposals.
 
 ## 006 · What does price stability buy a saver?
 
