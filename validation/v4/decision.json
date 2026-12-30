@@ -1,0 +1,24 @@
+{
+  "screen": false,
+  "coverage": false,
+  "accepted_accuracy": true,
+  "class_floor": false,
+  "local": {
+    "009": {
+      "Data quality": false,
+      "Identification": true,
+      "Hard money": false,
+      "Austrian economics": true,
+      "Bitcoin": false
+    },
+    "010": {
+      "Data quality": true,
+      "Identification": true,
+      "Hard money": false,
+      "Austrian economics": true,
+      "Bitcoin": false
+    }
+  },
+  "independent_human_review": "pending",
+  "autonomous_publication": false
+}

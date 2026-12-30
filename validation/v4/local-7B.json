@@ -1,0 +1,46 @@
+{
+  "009": {
+    "Data quality": [
+      "B",
+      "C"
+    ],
+    "Identification": [
+      "A",
+      "B"
+    ],
+    "Hard money": [
+      "C",
+      "A"
+    ],
+    "Austrian economics": [
+      "A",
+      "B"
+    ],
+    "Bitcoin": [
+      "C",
+      "C"
+    ]
+  },
+  "010": {
+    "Data quality": [
+      "A",
+      "B"
+    ],
+    "Identification": [
+      "A",
+      "B"
+    ],
+    "Hard money": [
+      "C",
+      "B"
+    ],
+    "Austrian economics": [
+      "A",
+      "B"
+    ],
+    "Bitcoin": [
+      "B",
+      "A"
+    ]
+  }
+}

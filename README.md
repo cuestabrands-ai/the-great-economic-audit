@@ -6,6 +6,8 @@ We check specific claims from published economics research, show the calculation
 
 | Audit | What the evidence supports | Scope |
 |---|---|---|
+| [010 · Do falling prices mean falling living standards?](audits/010.md) | Output per person rose in 85 of 105 deflation windows. The growth gap depended on the dates. | Five-year intervals in 18 economies, with a separate USD, gold and BTC basket comparison. |
+| [009 · Low rates, booms and crashes](audits/009.md) | Rate cuts preceded faster mortgage and housing growth. The later crisis signal was uncertain. | Observed short rates, 1,470 level windows and 1,443 cut windows. Separate collateral stress test. |
 | [008 · Debt and negative real rates](audits/008.md) | Six complete country rows reconcile. Japan’s subperiods imply 15 negative-rate years versus 18 for the full interval. | An unresolved table check and a separate US investor-return comparison. |
 | [007 · Who gains from surprise inflation?](audits/007.md) | All 18 simulated group estimates reconcile. Young borrowers and older savers can experience opposite effects. | Historical 1989 balance sheets, hypothetical inflation, no household microdata rerun. |
 | [006 · Can savers still afford the basket?](audits/006.md) | Cash lost purchasing power in 32 of 32 windows, bills in 13, gold in 12, BTC in 13 and an I bond proxy in 10. | US CPI-U, overlapping 12-month windows ending May 2022 to December 2024. |
@@ -15,13 +17,23 @@ We check specific claims from published economics research, show the calculation
 | [002 · Money growth and inflation](audits/002.md) | The chart gives r = 0.9504, falling to 0.8874 without the five fastest money growers. | Figure-to-table consistency, without original IMF data. |
 | [001 · Public debt and growth](#001--debt-and-growth) | A reconstructed negative mean becomes positive under a different sample and weighting scheme. | Two linked publications using one processed dataset. |
 
-[Research agenda · Five tests for fiat money](audits/agenda.md)
+[Research agenda · Monetary systems](audits/agenda.md)
 
 ## External validation and release decision
 
-[Latest validation · 192 new papers](validation/evidence.md) · [Earlier 96-paper test](validation/README.md) · [Scoring criteria](validation/protocol.md)
+[Latest validation · 216 fresh papers](validation/v4/README.md) · [Earlier 192 papers](validation/evidence.md) · [Original 96 papers](validation/README.md) · [Scoring criteria](validation/protocol.md)
 
-The new reviewers retrieve evidence from linked abstracts and can explicitly decline to infer a result. The first run accepted no cases. We retained the failure and tested another frozen design on a separate sample. Both models agreed across answer orders on 50 of 96 papers and matched the reference on 42 of those 50. Coverage (52.1%) and conditional accuracy (84.0%) fell short of the 70% and 90% thresholds. This evaluates selection and classification against external machine-curated labels. Numerical audits use separate, reproducible calculations. No agent runs unattended or publishes results.
+**Release held.** The models agreed on 54 of 216 papers and matched the reference on 52. Accepted accuracy reached 96.3%, but coverage reached only 25%. Just two of 24 null cases passed. Five of ten local interpretation checks passed, with both hard-money and both Bitcoin checks held for review.
+
+The latest reviewers prioritize evidence that mentions both the treatment and outcome, look for explicit null results and rotate choices for each paper. The benchmark uses externally produced machine-assisted labels. The local role checks test interpretation of short summaries. Neither replaces independent human review.
+
+## Reproduce 009 and 010
+
+Read the [design](audits/cycle-plan.md), [full tables](audits/cycle-tables.md) and noncommercial terms in [004](audits/004.md) and [005](audits/005.md). These are empirical extensions. Codex selected the specifications, wrote the code and drafted the reports.
+
+Using the Python environment below, run `sh run-cycles.sh` to rebuild both ledgers, check the counts separately and generate the charts and sensitivity tables. If starting without the 004 and 005 inputs, first run `sh setup.sh` for the pinned protocol tool and `sh run-extensions.sh`. Dynamic source revisions can trigger hash failures. Inspect any differences before changing the source vintage.
+
+For optional noncommercial validation on Apple Silicon, `sh run-cycle-review.sh` installs pinned MLX packages, downloads two model snapshots and the benchmark, and executes the external and local reviews. To rescore the saved predictions without inference, install the [pinned checkout](validation/methods.md) and run `python3 cycle_validation.py`. [Numerical checks](check_cycles.py) · [Review protocol](validation/v4/protocol.md) · [Reviewer code](referee.py)
 
 ## Reproduce 006–008
 
