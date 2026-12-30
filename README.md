@@ -1,18 +1,36 @@
 # The Great Economic Audit
 
-**Public research drafts · independent review pending · autonomous publication disabled**
+**Public research drafts · independent human review pending · autonomous publication disabled**
 
 We check specific claims from published economics research, show the calculations and ask what would change the conclusion. Every report considers hard money, Austrian economics and Bitcoin. Each perspective includes a proposed test and evidence that would challenge it.
 
 | Audit | What the evidence supports | Scope |
 |---|---|---|
+| [005 · Bitcoin, gold and USD](audits/005.md) | BTC had fewer losing one-year windows than gold, with deeper losses in the worst year. | US CPI and monthly averages, December 2014–December 2024. |
+| [004 · Credit booms and crises](audits/004.md) | Faster credit growth preceded more crises. The later investment reversal was uncertain. | Updated 18-economy panel. No identified monetary policy shock. |
 | [003 · Gold and industrial recovery](audits/003.md) | The earlier exit group accumulated 29.24 more log points of industrial growth over 1932–35. | Two groups from one interwar table. Selection into exit remains unresolved. |
 | [002 · Money growth and inflation](audits/002.md) | The chart gives r = 0.9504, falling to 0.8874 without the five fastest money growers. | Figure-to-table consistency, without original IMF data. |
 | [001 · Public debt and growth](#001--debt-and-growth) | A reconstructed negative mean becomes positive under a different sample and weighting scheme. | Two linked publications using one processed dataset. |
 
+[Next research questions · Five tests for fiat money](audits/agenda.md)
+
+## External validation and release decision
+
+[Read the 96-paper evaluation](validation/README.md) · [Frozen thresholds](validation/protocol.md) · [Evaluation methods](validation/methods.md)
+
+The reviewers agreed in both answer orders on 39 of 96 papers. Only 21 of those 39 decisions matched the benchmark, including just one correct unanimous decision across 32 null findings. The external screen failed. The project remains limited to supervised work. No background agent is authorized to report conclusions about papers or authors.
+
+## Reproduce 004 and 005
+
+These are empirical extensions. The authors’ full replication packages were not rerun. Codex selected the studies, wrote the calculations and interpretations, and designed the local reviewer challenges. The external benchmark labels came from EconCausal. All studies cover the hard-money, Austrian economics and Bitcoin perspectives, including evidence gaps.
+
+Read the noncommercial terms and acknowledgments in [004](audits/004.md) and the input notes in [005](audits/005.md). Install the Python environment with `python3 -m venv .venv` and `.venv/bin/python -m pip install -r requirements.lock`. Then run `sh run-extensions.sh`. It fetches public data into the ignored .inputs folder and checks the frozen hashes. A changed source must be investigated before rerunning. [Research plan](audits/next-plan.json) · [Coverage change](audits/coverage.md) · [Code](extensions.py)
+
+The full test suite needs the debt, monetary and extension setup scripts, plus the external benchmark checkout. The optional model runs can be skipped when rescoring the saved predictions. Run `.venv/bin/python -m unittest -v` once local dependencies and inputs are available.
+
 ## Reproduce 002 and 003
 
-Run `sh setup.sh` for the base environment, then `sh run-monetary.sh` with Poppler’s pdftocairo on PATH. Run `.venv/bin/python -m unittest -v` to check the results. This requires a network connection for setup and input downloads. The computation itself runs locally. The vector extraction is sensitive to Poppler versions. If a hash or marker count fails, investigate the source or parser before changing the frozen comparison.
+Run `sh setup.sh` for the base environment, then `sh run-monetary.sh` with Poppler’s pdftocairo on PATH. Run `.venv/bin/python -m unittest test_monetary -v` to check these two results. This requires a network connection for setup and input downloads. The computation itself runs locally. The vector extraction is sensitive to Poppler versions. If a hash or marker count fails, investigate the source or parser before changing the frozen comparison.
 
 [Input protocol](audits/plan.json) · [Results](audits/results.json) · [Reviewer evaluation](audits/review.md) · [Source and methods](monetary.py)
 
@@ -33,7 +51,7 @@ Tested on Apple Silicon with Python 3.14.6, git, curl and pip. Use a fresh direc
 ```sh
 sh setup.sh
 .venv/bin/python report.py
-.venv/bin/python -m unittest -v
+.venv/bin/python -m unittest test_audit -v
 ```
 
 Setup downloads two GitHub checkouts and the processed data, then runs the calculations. After setup, rerun offline with `.venv/bin/python audit.py` before rebuilding the report. Installers require network access. The full fresh-machine bootstrap has not been independently tested. Use only the tracked repository files for public review. Never publish the parent directory, local environments, raw downloads or model drafts.
@@ -53,7 +71,7 @@ The registered target tolerance is 0.05 percentage points inclusive. We also req
 - [LangGraph](https://github.com/langchain-ai/langgraph) coordinates deterministic checks. [PyFixest](https://github.com/py-econometrics/pyfixest) fits the extension. Exact Python dependencies are in requirements.lock. Each upstream project retains its license.
 - Codex drafted the software, selected the papers, extracted the targets, traced the testimony and wrote the interpretations. A separate local model proposes review questions only.
 
-## Experimental review roles
+## Original 001 experimental review roles
 
 Optional on Apple Silicon with Metal access. Run `sh setup-model.sh` after the calculations or `.tools/ai/bin/python review.py` after installation. The separate MLX environment runs [Qwen3 0.6B 4-bit](https://huggingface.co/mlx-community/Qwen3-0.6B-4bit) offline after download. Five isolated prompts per paper share one model. Each receives only the focal summary. Their outputs cannot certify evidence. Review .private/reviews.json locally.
 

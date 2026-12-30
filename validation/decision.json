@@ -1,0 +1,16 @@
+{
+  "external_screen_passed": false,
+  "case_roles_for_review": [
+    [
+      "004",
+      "Data quality"
+    ],
+    [
+      "004",
+      "Hard money"
+    ]
+  ],
+  "human_adjudication": "pending",
+  "autonomous_publication": false,
+  "scope": "Two studies only. No ingestion queue."
+}
