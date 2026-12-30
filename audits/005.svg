@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 980 642" width="980" height="642" font-family="Arial, sans-serif"><title>How often did purchasing power fall?</title><rect width="100%" height="100%" fill="#faf9f3"/>
+<text x="36" y="39" font-size="15" font-weight="700" text-anchor="start" fill="#00746b">THE GREAT ECONOMIC AUDIT     /     005</text>
+<line x1="36" y1="56" x2="944" y2="56" stroke="#142f32" stroke-width="2"/>
+<text x="36" y="103" font-size="32" font-weight="700" text-anchor="start" fill="#142f32">How often did purchasing power fall?</text>
+<text x="36" y="139" font-size="19" font-weight="400" text-anchor="start" fill="#586768">Share of rolling periods with a loss after US inflation, December 2014 to December 2024</text>
+<text x="36" y="217" font-size="22" font-weight="700" text-anchor="start" fill="#142f32">1 month</text>
+<text x="160" y="189" font-size="17" font-weight="700" text-anchor="start" fill="#a53c22">BTC</text>
+<line x1="225" y1="183" x2="775" y2="183" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="183" x2="445.0" y2="183" stroke="#a53c22" stroke-width="12"/>
+<text x="940" y="189" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">48/120  (40.0%)</text>
+<text x="160" y="214" font-size="17" font-weight="700" text-anchor="start" fill="#00746b">gold</text>
+<line x1="225" y1="208" x2="775" y2="208" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="208" x2="495.41666666666663" y2="208" stroke="#00746b" stroke-width="12"/>
+<text x="940" y="214" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">59/120  (49.2%)</text>
+<text x="160" y="239" font-size="17" font-weight="700" text-anchor="start" fill="#586768">USD</text>
+<line x1="225" y1="233" x2="775" y2="233" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="233" x2="651.25" y2="233" stroke="#586768" stroke-width="12"/>
+<text x="940" y="239" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">93/120  (77.5%)</text>
+<text x="36" y="316" font-size="22" font-weight="700" text-anchor="start" fill="#142f32">1 year</text>
+<text x="160" y="288" font-size="17" font-weight="700" text-anchor="start" fill="#a53c22">BTC</text>
+<line x1="225" y1="282" x2="775" y2="282" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="282" x2="346.10091743119267" y2="282" stroke="#a53c22" stroke-width="12"/>
+<text x="940" y="288" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">24/109  (22.0%)</text>
+<text x="160" y="313" font-size="17" font-weight="700" text-anchor="start" fill="#00746b">gold</text>
+<line x1="225" y1="307" x2="775" y2="307" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="307" x2="441.9724770642202" y2="307" stroke="#00746b" stroke-width="12"/>
+<text x="940" y="313" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">43/109  (39.4%)</text>
+<text x="160" y="338" font-size="17" font-weight="700" text-anchor="start" fill="#586768">USD</text>
+<line x1="225" y1="332" x2="775" y2="332" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="332" x2="775.0" y2="332" stroke="#586768" stroke-width="12"/>
+<text x="940" y="338" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">109/109  (100.0%)</text>
+<text x="36" y="415" font-size="22" font-weight="700" text-anchor="start" fill="#142f32">3 years</text>
+<text x="160" y="387" font-size="17" font-weight="700" text-anchor="start" fill="#a53c22">BTC</text>
+<line x1="225" y1="381" x2="775" y2="381" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="381" x2="244.41176470588235" y2="381" stroke="#a53c22" stroke-width="12"/>
+<text x="940" y="387" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">3/85  (3.5%)</text>
+<text x="160" y="412" font-size="17" font-weight="700" text-anchor="start" fill="#00746b">gold</text>
+<line x1="225" y1="406" x2="775" y2="406" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="406" x2="341.47058823529414" y2="406" stroke="#00746b" stroke-width="12"/>
+<text x="940" y="412" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">18/85  (21.2%)</text>
+<text x="160" y="437" font-size="17" font-weight="700" text-anchor="start" fill="#586768">USD</text>
+<line x1="225" y1="431" x2="775" y2="431" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="431" x2="775.0" y2="431" stroke="#586768" stroke-width="12"/>
+<text x="940" y="437" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">85/85  (100.0%)</text>
+<text x="36" y="514" font-size="22" font-weight="700" text-anchor="start" fill="#142f32">5 years</text>
+<text x="160" y="486" font-size="17" font-weight="700" text-anchor="start" fill="#a53c22">BTC</text>
+<line x1="225" y1="480" x2="775" y2="480" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="480" x2="234.01639344262296" y2="480" stroke="#a53c22" stroke-width="12"/>
+<text x="940" y="486" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">1/61  (1.6%)</text>
+<text x="160" y="511" font-size="17" font-weight="700" text-anchor="start" fill="#00746b">gold</text>
+<line x1="225" y1="505" x2="775" y2="505" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="505" x2="225.0" y2="505" stroke="#00746b" stroke-width="12"/>
+<text x="940" y="511" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">0/61  (0.0%)</text>
+<text x="160" y="536" font-size="17" font-weight="700" text-anchor="start" fill="#586768">USD</text>
+<line x1="225" y1="530" x2="775" y2="530" stroke="#e3e7e1" stroke-width="12"/>
+<line x1="225" y1="530" x2="775.0" y2="530" stroke="#586768" stroke-width="12"/>
+<text x="940" y="536" font-size="17" font-weight="400" text-anchor="end" fill="#142f32">61/61  (100.0%)</text>
+<line x1="36" y1="571" x2="944" y2="571" stroke="#cdd6d2" stroke-width="1"/>
+<text x="36" y="606" font-size="16" font-weight="400" text-anchor="start" fill="#586768">Overlapping windows   /   Monthly averages   /   USD earns no interest   /   Loss frequency omits severity</text>
+</svg>
