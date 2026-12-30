@@ -1,0 +1,186 @@
+{
+  "p": {
+    "version": 1,
+    "csv_sha256": "6c38baac9bf7b091f4b08c25db0e2483f0919309560422fe244348be19f6d5ab",
+    "years": [
+      1946,
+      2009
+    ],
+    "cutoff_exclusive": 90,
+    "omit": [
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Canada",
+      "Denmark"
+    ],
+    "skip_through": {
+      "Australia": 1950,
+      "Canada": 1950,
+      "New Zealand": 1949
+    },
+    "reported_nz_1951": -7.9,
+    "flags_in_order": [
+      "omit",
+      "skip",
+      "equal_country",
+      "transcription"
+    ],
+    "targets": {
+      "0000": "2.2",
+      "1000": "1.9",
+      "0100": "1.9",
+      "0010": "1.9",
+      "1100": "1.7",
+      "1010": "1.4",
+      "0110": "0.3",
+      "1110": "0.0",
+      "1111": "-0.1"
+    },
+    "tolerance_pp": 0.05,
+    "sensitivity_cutoffs": [
+      80,
+      90,
+      100
+    ],
+    "drop_one_country": true,
+    "extension": "OLS growth on debt >90 indicator, country and year fixed effects, country-clustered CRV1",
+    "lenses": [
+      "Hard money",
+      "Austrian economics",
+      "Bitcoin"
+    ]
+  },
+  "cells": {
+    "0000": {
+      "computed": 2.167971692398155,
+      "printed": "2.2",
+      "years": 110,
+      "countries": 10,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 2.2 (printed_parsed, read as recorded)"
+    },
+    "1000": {
+      "computed": 1.8753563463558711,
+      "printed": "1.9",
+      "years": 75,
+      "countries": 7,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 1.9 (printed_parsed, read as recorded)"
+    },
+    "0100": {
+      "computed": 1.919934342424348,
+      "printed": "1.9",
+      "years": 96,
+      "countries": 8,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 1.9 (printed_parsed, read as recorded)"
+    },
+    "0010": {
+      "computed": 1.9338010183819139,
+      "printed": "1.9",
+      "years": 110,
+      "countries": 10,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 1.9 (printed_parsed, read as recorded)"
+    },
+    "1100": {
+      "computed": 1.692154775009694,
+      "printed": "1.7",
+      "years": 71,
+      "countries": 7,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 1.7 (printed_parsed, read as recorded)"
+    },
+    "1010": {
+      "computed": 1.4343273431322372,
+      "printed": "1.4",
+      "years": 75,
+      "countries": 7,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 1.4 (printed_parsed, read as recorded)"
+    },
+    "0110": {
+      "computed": 0.2996613770915808,
+      "printed": "0.3",
+      "years": 96,
+      "countries": 8,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 0.3 (printed_parsed, read as recorded)"
+    },
+    "1110": {
+      "computed": -0.024219613878474218,
+      "printed": "0.0",
+      "years": 71,
+      "countries": 7,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against 0.0 (printed_parsed, read as recorded)"
+    },
+    "1111": {
+      "computed": -0.06206223729373001,
+      "printed": "-0.1",
+      "years": 71,
+      "countries": 7,
+      "within_tolerance": true,
+      "editor_match": true,
+      "editor_rule": "half-unit",
+      "detail": "half-unit at 1 decimal(s) against -0.1 (printed_parsed, read as recorded)"
+    }
+  },
+  "sensitivity": {
+    "80": {
+      "above": 2.258243123965402,
+      "other": 3.594024249382651,
+      "n": 144
+    },
+    "90": {
+      "above": 2.167971692398155,
+      "other": 3.5605777830378917,
+      "n": 110
+    },
+    "100": {
+      "above": 2.4159370089099372,
+      "other": 3.505100014903941,
+      "n": 81
+    },
+    "leave_out": {
+      "Australia": 2.0914822275353857,
+      "Belgium": 2.0506609213735048,
+      "Canada": 2.1304160580602,
+      "Greece": 2.0129108369648026,
+      "Ireland": 2.150261030716476,
+      "Italy": 2.28187886163797,
+      "Japan": 2.3324953958924444,
+      "New Zealand": 2.1486023890370305,
+      "UK": 2.1197150132437397,
+      "US": 2.324834504066767
+    }
+  },
+  "extension": {
+    "beta": -1.6357015541894127,
+    "se": 0.6332957241099682,
+    "n": 1171,
+    "clusters": 20
+  },
+  "crosscheck": {
+    "0000": 2.1679716923981553,
+    "1111": -0.062062237293729776
+  },
+  "verified": true
+}
