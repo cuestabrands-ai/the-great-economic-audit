@@ -1,0 +1,7 @@
+.venv/
+.inputs/
+.tools/
+__pycache__/
+.DS_Store
+.env*
+.private/

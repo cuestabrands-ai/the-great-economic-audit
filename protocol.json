@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "csv_sha256": "6c38baac9bf7b091f4b08c25db0e2483f0919309560422fe244348be19f6d5ab",
+  "years":[1946,2009],
+  "cutoff_exclusive":90,
+  "omit":["Australia","Austria","Belgium","Canada","Denmark"],
+  "skip_through":{"Australia":1950,"Canada":1950,"New Zealand":1949},
+  "reported_nz_1951":-7.9,
+  "flags_in_order":["omit","skip","equal_country","transcription"],
+  "targets":{"0000":"2.2","1000":"1.9","0100":"1.9","0010":"1.9","1100":"1.7","1010":"1.4","0110":"0.3","1110":"0.0","1111":"-0.1"},
+  "tolerance_pp":0.05,
+  "sensitivity_cutoffs":[80,90,100],
+  "drop_one_country":true,
+  "extension":"OLS growth on debt >90 indicator, country and year fixed effects, country-clustered CRV1",
+  "lenses":["Hard money","Austrian economics","Bitcoin"]
+}
