@@ -1,0 +1,5 @@
+# Audits 009–010 · fourth external test
+
+Use the same pinned EconCausal source and Qwen model revisions as [v3](../v3/protocol.md). Exclude every previously sampled paper ID (288), including alternate tasks for the same paper. Require linked abstract length ≥100 characters. Only 14 eligible finance and 25 economics papers have a null task before resolving overlaps. Reserve null cases first, then negative and positive, 12/48/48 per domain for 216 fresh papers. Hash order and prompts in referee.py. Report class-balanced correct share as well as the observed mix. No direct improvement estimate against earlier, differently composed cohorts.
+
+Select up to two passages with a joint treatment and outcome bonus and explicit null language. Reorder choices per paper and put each option in a different position on the second pass. Use greedy decoding, one token each. Require both orders and both models to agree on a substantive label. Count missing evidence or malformed replies as holds. Preserve 70% coverage, 90% accepted accuracy and 75% correct on all papers within each class. No autonomous release without independent human review. No tuning on this set.
