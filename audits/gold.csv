@@ -1,0 +1,18 @@
+country,group,1930,1931,1932,1933,1934,1935,1936
+Austria,exit,-16,-19,-14,3,11,13,7
+Canada,exit,-16,-18,-20,4,20,10,10
+Czechoslovakia,exit,-11,-10,-24,-5,10,5,14
+Denmark,exit,8,-8,-9,14,11,7,4
+Estonia,exit,-2,-9,-17,5,17,10,10
+Finland,exit,-10,-13,-19,2,3,10,9
+Germany,exit,-15,-24,-24,13,27,16,12
+Greece,exit,1,2,-8,10,12,12,-3
+Hungary,exit,-6,-8,-6,7,12,7,10
+Japan,exit,-5,-3,7,15,13,10,6
+Latvia,exit,8,-20,-8,31,15,5,4
+Norway,exit,1,-25,17,1,4,10,9
+Sweden,exit,3,-7,-8,2,19,11,9
+United Kingdom,exit,-8,-10,0,5,11,7,9
+France,stay,-1,-14,-19,12,-7,-4,7
+Netherlands,stay,2,-6,-13,7,2,-3,1
+Poland,stay,-13,-14,-20,9,12,7,10
