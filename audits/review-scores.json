@@ -1,0 +1,218 @@
+{
+  "baseline": {
+    "model": "Qwen3-0.6B-4bit",
+    "correct": 6,
+    "both": 1,
+    "eligible": 0,
+    "items": [
+      {
+        "case": "002",
+        "role": "Data quality",
+        "answers": [
+          "B",
+          "A"
+        ],
+        "correct": 0,
+        "eligible": false
+      },
+      {
+        "case": "002",
+        "role": "Identification",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "002",
+        "role": "Hard money",
+        "answers": [
+          "B",
+          "A"
+        ],
+        "correct": 0,
+        "eligible": false
+      },
+      {
+        "case": "002",
+        "role": "Austrian economics",
+        "answers": [
+          "A",
+          "A"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "002",
+        "role": "Bitcoin",
+        "answers": [
+          "B",
+          "A"
+        ],
+        "correct": 0,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Data quality",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Identification",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Hard money",
+        "answers": [
+          "B",
+          "A"
+        ],
+        "correct": 0,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Austrian economics",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Bitcoin",
+        "answers": [
+          "B",
+          "A"
+        ],
+        "correct": 0,
+        "eligible": false
+      }
+    ]
+  },
+  "upgrade": {
+    "model": "Qwen3-4B-Instruct-2507-4bit",
+    "correct": 17,
+    "both": 7,
+    "eligible": 6,
+    "items": [
+      {
+        "case": "002",
+        "role": "Data quality",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": true
+      },
+      {
+        "case": "002",
+        "role": "Identification",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": true
+      },
+      {
+        "case": "002",
+        "role": "Hard money",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "002",
+        "role": "Austrian economics",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": true
+      },
+      {
+        "case": "002",
+        "role": "Bitcoin",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Data quality",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": true
+      },
+      {
+        "case": "003",
+        "role": "Identification",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": true
+      },
+      {
+        "case": "003",
+        "role": "Hard money",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "correct": 1,
+        "eligible": false
+      },
+      {
+        "case": "003",
+        "role": "Austrian economics",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": true
+      },
+      {
+        "case": "003",
+        "role": "Bitcoin",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "correct": 2,
+        "eligible": false
+      }
+    ]
+  }
+}

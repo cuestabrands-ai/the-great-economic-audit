@@ -1,8 +1,30 @@
 # The Great Economic Audit
 
+**Public research drafts · independent review pending · autonomous publication disabled**
+
+We check specific claims from published economics research, show the calculations and ask what would change the conclusion. Every report considers hard money, Austrian economics and Bitcoin. Each perspective includes a proposed test and evidence that would challenge it.
+
+| Audit | What the evidence supports | Scope |
+|---|---|---|
+| [003 · Gold and industrial recovery](audits/003.md) | The earlier exit group accumulated 29.24 more log points of industrial growth over 1932–35. | Two groups from one interwar table. Selection into exit remains unresolved. |
+| [002 · Money growth and inflation](audits/002.md) | The chart gives r = 0.9504, falling to 0.8874 without the five fastest money growers. | Figure-to-table consistency, without original IMF data. |
+| [001 · Public debt and growth](#001--debt-and-growth) | A reconstructed negative mean becomes positive under a different sample and weighting scheme. | Two linked publications using one processed dataset. |
+
+## Reproduce 002 and 003
+
+Run `sh setup.sh` for the base environment, then `sh run-monetary.sh` with Poppler’s pdftocairo on PATH. Run `.venv/bin/python -m unittest -v` to check the results. This requires a network connection for setup and input downloads. The computation itself runs locally. The vector extraction is sensitive to Poppler versions. If a hash or marker count fails, investigate the source or parser before changing the frozen comparison.
+
+[Input protocol](audits/plan.json) · [Results](audits/results.json) · [Reviewer evaluation](audits/review.md) · [Source and methods](monetary.py)
+
+Codex wrote the calculations and interpretations, selected the articles, extracted published figures and checked the table transcription. LangGraph runs the numerical studies independently. The optional local AI reviewers see only the summaries. They cannot change the numbers, publish, contact authors or expand their work queue. Run `sh setup-reviewers.sh` to compare both models locally on Apple Silicon. The earlier setup-model.sh belongs to 001.
+
+**Corrections.** Please open a GitHub issue with the audit number, source page, exact quantity and a reproducible calculation. Keep confidential data out of issues. Findings concern the listed checks only. No inference of intent is made.
+
+## 001 · Debt and growth
+
 [Read the first audit](index.html) · [Review the evidence](results.json) · [Inspect the research protocol](protocol.json)
 
-This public-facing research draft tests a published numerical dispute over high debt. Two papers use related evidence. This is one retrospective pilot, not two independent confirmations. No external release or human sign-off yet.
+This public-facing research draft tests a published numerical dispute over high debt. Two papers use related evidence. This is one retrospective pilot, not two independent confirmations. Independent human review is pending.
 
 ## Reproduce locally
 
@@ -14,7 +36,7 @@ sh setup.sh
 .venv/bin/python -m unittest -v
 ```
 
-Setup downloads two GitHub checkouts and the processed data, then runs the calculations. After setup, rerun offline with `.venv/bin/python audit.py` before rebuilding the report. Installers require network access. The full fresh-machine bootstrap has not been independently tested. The release directory should include only index.html, results.json, protocol.json, README.md, protocol.sha256, source, lock files and tests. Never publish the parent directory, local environments, raw downloads or model drafts.
+Setup downloads two GitHub checkouts and the processed data, then runs the calculations. After setup, rerun offline with `.venv/bin/python audit.py` before rebuilding the report. Installers require network access. The full fresh-machine bootstrap has not been independently tested. Use only the tracked repository files for public review. Never publish the parent directory, local environments, raw downloads or model drafts.
 
 ## Audit scope
 
@@ -39,4 +61,4 @@ The first run produced ten questions. Three introduced unsupported populations, 
 
 ## Release checklist
 
-Obtain independent review of the arithmetic, historical data, claims, disclosures, adverse evidence and policy source. Verify current corrections, data terms and software notices. Choose a license for original code, a public contact and an author-response process before publication. Keep a dated change log. A new topic needs new calculation code, a frozen protocol, source locations, case-specific model prompts and review of the narrative. Do not reuse the pilot text automatically.
+Obtain independent review of the arithmetic, historical data, claims, disclosures, adverse evidence and policy source. Verify current corrections, data terms and software notices. Choose a license for original code, a public contact and an author-response process before a formal release. Keep a dated change log. A new topic needs new calculation code, a frozen protocol, source locations, case-specific model prompts and review of the narrative. Do not reuse the pilot text automatically.
