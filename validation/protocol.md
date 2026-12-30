@@ -1,0 +1,7 @@
+# External sign-prediction check · fixed before scoring
+
+Use the noncommercial [EconCausal Authors benchmark](https://github.com/econaikaist/econcausal-benchmark/tree/4cb97b20f693966f127ead3dd55846c461cfaed1), CC BY-NC 4.0, Task 1. Draw 16 papers without replacement per domain (economics, finance) and label (+, -, None). Exclude mixed labels. This balanced diagnostic does not estimate real-world prevalence. Stable SHA-256 ordering, one case per paper. Never pass answers, source IDs, titles, published abstracts, existing questions or other agents’ predictions to a model. Each sees context, treatment and outcome only. Automated labels can be wrong and training contamination cannot be excluded.
+
+Compare 4B and 7B local models with two permutations, greedy, one token per choice. Map A/B/C to signs before scoring. Require unanimous valid classifications across both models and both permutations for escalation. Otherwise abstain. Score by paper. Report order agreement, both-order accuracy, coverage, conditional accuracy, class recall and uncertainty. No tuning on these items. Conditional accuracy means agreement with external labels, not article validity.
+
+Minimum thresholds for considering broader supervised testing: coverage at least 70%, accepted accuracy at least 90%, at least 75% of all cases in each class correctly accepted. Block on any miss. Even a pass cannot authorize autonomous publication. An independent human audit of full articles, verification of citations and error-detection testing are separate outstanding requirements.
