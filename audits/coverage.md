@@ -1,0 +1,3 @@
+# Data availability amendment
+
+The first 005 run stopped before computing returns. The daily FRED series contains 22 missing days in December 2014, 12 in January 2015 and one in September 2020. Retain the planned interval with monthly means over available quotes, without imputation. Also repeat the analysis from February 2015, the first month after the sparse opening period. Make this second analysis visible alongside the original, including the effect on long-run returns. The daily files are unchanged. This amendment preceded the first successful return calculation. The credit estimates were already available.
