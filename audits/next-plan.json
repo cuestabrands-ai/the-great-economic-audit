@@ -1,0 +1,26 @@
+{
+  "004": {
+    "paper": "https://doi.org/10.1257/aer.102.2.1029",
+    "source": "https://www.macrohistory.net/app/download/9834512469/JSTdatasetR6.dta?t=1720600177",
+    "sha256": "b0ebb74a8d1b5b1bc9033fc46a6dcc578736afff8ce1e1086b7840f2649e79b3",
+    "window": [1870, 2008],
+    "exclude": [[1914,1919],[1939,1947]],
+    "sample": "All 18 R6 economies. For outcome year t require uninterrupted t-6 through t, no excluded years, positive real loans at both endpoints and observed crisis indicator.",
+    "primary": "Annualized log growth in CPI-deflated loans over t-6 to t-1. Crisis probability linear regression with country and year effects, CRV1 by country.",
+    "mechanism": "Regress credit growth on the nominal short rate at t-6. Regress the t-6 to t-1 investment share change and t-1 to t+2 reversal on growth. Same estimator. No outcome beyond 2008 or crossing excluded years.",
+    "checks": ["country FE alone","post-1950 outcomes","exclude 2007-08","leave one country out","old crisis coding","pooled high versus low credit quartiles"]
+  },
+  "005": {
+    "paper": "https://doi.org/10.1016/j.jeconbus.2024.106218",
+    "pink": "https://thedocs.worldbank.org/en/doc/5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx",
+    "sha256": "bd89b83eeceadaecb803018c104f76b316d2df3fae28ef7afde48021100c7e11",
+    "btc": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+    "cpi": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS",
+    "btc_digest": "4338bdafdbd7bfc938cd93a59f0eea7e1da52ca383e8021c0201e5ca27f8f759",
+    "cpi_digest": "25d70502fc527b233de73bba1eaca5172b9b45074c89fc30de1761ab2de150ba",
+    "window": ["2014-12","2024-12"],
+    "assets": "Daily Coinbase BTC/USD averaged within month, World Bank monthly gold and non-interest-bearing USD, all divided by US all-items CPI-U NSA.",
+    "horizons": [1,12,36,60],
+    "checks": ["median, loss count, worst rolling real return","monthly peak-to-trough real drawdown","December to December returns","12-month windows ending at YoY CPI >=4 percent vs below","start December 2019","correlation of nominal monthly log return with realized monthly log inflation for BTC and gold"]
+  }
+}
