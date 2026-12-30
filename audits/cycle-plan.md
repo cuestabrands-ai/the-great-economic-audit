@@ -1,0 +1,17 @@
+# Prospective design for 009 and 010
+
+Use the two latest discussion topics. Preserve the older firm and fiscal proposals for later. These are directional extensions. The source files and SHA-256 pins are those of [004 and 005](next-plan.json). Use JST R6, all 18 economies, 1870–2019 to avoid the pandemic. Drop windows touching 1914–19 or 1939–47 in primary tests. Never bridge gaps. Retain crises and failed pegs. Count each eligible country-window once. No currency survival or institutional ranking inference.
+
+## 009 · Cheap credit and the housing cycle
+
+[Betting the House](https://www.nber.org/books-and-chapters/nber-international-seminar-macroeconomics-2014/betting-house). Use a one percentage point lower short rate at t as the main predictor. For a common sample measure annualized log growth of CPI-deflated mortgage balances and house prices over t to t+3, real house price growth from t+3 to t+6, and any crisis in t+4 to t+6 (percentage points). Require all six future crisis flags and positive price and balance endpoints as used. Regress each outcome on the rate predictor with country and start-year effects. Also relate subsequent crisis and price reversal to initial real mortgage growth. Check dropping crises in t through t+3, post-1947, pre-1914 and replacing the level with a one-year nominal rate cut. Pre-1914 is a historical proxy, not a redemption classification. The strong boom-bust account needs faster lending and price appreciation followed by a weaker price path and more crises. Do not infer a policy shock from the level.
+
+## 010 · Deflation and output
+
+[Atkeson and Kehoe](https://www.nber.org/papers/w10268). Use adjacent nonoverlapping five-year intervals starting 1870, 1875, … ending by 2019. Use annualized log CPI and real GDP per capita (rgdpmad) changes, classify negative unrounded values as deflation and contraction respectively. Require positive endpoints. Report joint counts, average growth and contraction risk by price direction. Compare country and start-year adjusted growth and risk against nondeflation. Repeat excluding windows touching 1929–39, shifting the grid by 1–4 years, pre-1914, post-1947, including wars and requiring annualized price declines over 1%. Describe intervals with and without any crisis in years 1–5 on complete flags. If adjusted growth is robustly weaker outside the Depression that challenges benign deflation. Growing output during falling prices refutes inevitability only. Neither productivity nor policy causation is identified.
+
+## Common checks
+
+Report descriptive 95% country-clustered CRV1 intervals with t critical values, using the 004 estimator. Suppress estimates with fewer than five countries or no identifying variation. Flag thin comparisons. Intervals are pointwise, with overlapping 009 windows, shared shocks and many checks. Recompute primary slopes by a separate dummy-variable least-squares implementation.
+
+For a separate US illustration use February 2015–December 2024 monthly average BTC and gold USD prices, physical USD and CPI-U from 005. For 009 count 12-month endpoints below initial principal at 50% and 70% loan-to-value, zero interest, fixed USD debt, no interim liquidation. For 010 count declines in the price of a US basket expressed in each asset and report median change. No fees, taxes, carry or custody costs. These are collateral or numeraire exercises under fiat, never a historical Bitcoin regime. Include distinct hard-money, Austrian and Bitcoin challenges in each report.
