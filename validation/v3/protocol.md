@@ -1,0 +1,5 @@
+# Follow-up diagnostic after v2 failed
+
+In v2 no item passed unanimity. The 7B model selected D on 157/192 prompts. D always meant insufficient evidence. Before the next run we changed the retrieval and wording and rotated all four choices, including abstention. Preserve v2 in full. These changes and a new sample mean that differences cannot establish why scores changed.
+
+Take another balanced 96 disjoint papers from the same externally labelled source, excluding both earlier cohorts (192 paper IDs). Freeze the hash ordering and the two-sentence retrieval heuristic in rotating.py. First pass order is positive, negative, null, unknown. Second pass order is null, unknown, negative, positive. Use the same models, one-token greedy decoding, two passes each, and the same coverage (70%), conditional accuracy (90%) and worst-class correct share (75%) gates. Any unknown or disagreement excludes the paper from automatic acceptance. Do not retry after this run. No deployment irrespective of score without separate human adjudication.
