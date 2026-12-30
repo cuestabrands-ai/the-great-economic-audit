@@ -1,5 +1,5 @@
 {
  "002":{"source":"https://drphilipshaw.com/Protected/Some%20Monetary%20Facts.pdf","sha256":"91db791d140068eeb986a10fc7dd0b525335654e4b19b7a2f554fe825e8590f8","page":13,"n":110,"r":0.950,"chart_tolerance":0.005,"checks":["Pearson","Spearman","remove top 5 M2","leave one out"]},
- "003":{"source":"https://www.nber.org/system/files/chapters/c11482/c11482.pdf#page=14","sha256":"e717b1e01fb0a9335e1954e7ac12287d49b7361b06367c3a1bc07f252e043a2d","exit":[-5,-12,-7,8,13,10,8],"stay":[-4,-11,-17,10,2,0,6],"rounding_bound":1,"checks":["1930-36 equal country means","1932-35 cumulative log gap","leave one out","pre-exit 1930 gap"]},
+ "003":{"source":"https://www.nber.org/system/files/chapters/c11482/c11482.pdf#page=14","sha256":"ab728f12d9556547ce1a3321506d00c80fc9a29a6690bf097351f531fda610bd","exit":[-5,-12,-7,8,13,10,8],"stay":[-4,-11,-17,10,2,0,6],"rounding_bound":1,"checks":["1930-36 equal country means","1932-35 cumulative log gap","leave one out","pre-exit 1930 gap"]},
  "review":{"roles":["Data quality","Identification","Hard money","Austrian economics","Bitcoin"],"scope":"two cases only","release":"manual approval after evidence and model review"}
 }
