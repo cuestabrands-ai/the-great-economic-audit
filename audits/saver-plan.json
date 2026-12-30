@@ -1,0 +1,24 @@
+{
+  "006": {
+    "window":["2021-05","2024-12"],
+    "question":"Can each asset still buy the starting basket after 12 months? Use CPI-U all items, food, rent of primary residence. Loss = strictly negative real change. Report counts, medians and minima. Overlap is descriptive.",
+    "assets":"Use 005 price sources and conventions for BTC, gold and cash. Savings uses prior month FDIC national savings quote as annual effective yield. Bills use French monthly RF ending in return month. Series I held exactly 12 months uses 6 + 3 months of interest with early redemption penalty, before tax and without Treasury rounding.",
+    "sensitivity":"0 and 100 basis points annual cost for BTC and gold plus a 50 basis point round trip in cost scenario. No fees in baseline. Count December starts separately. Nominal cash at constant 2 percent inflation over 35 years.",
+    "CPIUFDNS":"67f6b9db054ddf68beff71b7f3feefd21fa76236e215b11eb917ef1bc90e90e4",
+    "CUUR0000SEHA":"ec08947a0b3d576ec714ca2c89aa219e102992e6ca0752cdaca9c1373a5f9aeb",
+    "SNDR":"5c3de5da9617a1fb04248e9dc5f32b275a5a2a1b9c7f7cffda0130494a7d5504",
+    "rf":"892d2828c47dba4a744502e6dbdf5aef1e6f4faf00c198d40b17e8791fb769d8",
+    "issue_rates":{"2021-05":[3.54,7.12],"2021-11":[7.12,9.62],"2022-05":[9.62,6.48],"2022-11":[6.89,3.79],"2023-05":[4.30,4.86],"2023-11":[5.27,4.28]},
+    "rate_source":"https://www.treasurydirect.gov/files/savings-bonds/i-bond-rate-chart.pdf"
+  },
+  "007": {
+    "source":"https://faculty.wcas.northwestern.edu/mdo738/research/Doepke_Schneider_JPE_06.pdf",
+    "sha256":"05dd10ff3189ec1471c99746fe6853c9740862812fb2ec846a35644443c67c18",
+    "test":"Recompute 1989 Table 3 full-surprise changes in units of mean group wealth using Table 1 and exp(-0.05*10)-1. Tolerance 0.05 plus propagated 0.05 NNP rounding. Check all class component sums, compare published indexing scenario, verify Table 2 household offsets. Stress symmetric log deflation. No reconstruction of unobserved microdata."
+  },
+  "008": {
+    "source":"https://www.imf.org/external/pubs/ft/wp/2015/wp1507.pdf",
+    "sha256":"b5077eb8d5415f7405349c35e49284ae3dca2134b85b9f3023f93aad1057f4ad",
+    "test":"Reconcile full 1945–80 shares with implied integer counts from three equal 12-year blocks in Table 3 for uninterrupted 36-year countries only, allowing displayed rounding. Compare with Table 2. Average published Table 4 overlap bounds across 12 countries. For the US separately compare 1945–80 realized real government bond and bill returns in JST R6, by block and excluding 1945–46. These measure investor returns, not contractual debt service."
+  }
+}
