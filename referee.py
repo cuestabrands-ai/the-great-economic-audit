@@ -72,3 +72,21 @@ def normalize(uid,token,i):
     if token not in list('ABCD'):raise ValueError('Invalid token')
     sign=layout(uid,i)['ABCD'.index(token)]
     return '?' if sign=='unknown' else 'ABC'[orders[i].index(sign)]
+def evaluate():
+    raw={tag:json.loads((R/(tag+'.json')).read_text()) for tag in engines}
+    batch=list(cases())
+    if len(batch)!=216 or any(set(x)!={c[0] for c in batch} for x in raw.values()):raise ValueError('Incomplete run')
+    rows=[]
+    for uid,domain,label,_ in batch:
+        pairs={k:[normalize(uid,c,i) for i,c in enumerate(v[uid])] for k,v in raw.items()}
+        rows.append((domain,label,pairs,merge(list(pairs.values()))))
+    res={'all':metrics(rows)}
+    for key in labels+['econ','finance']:res[key]=metrics([r for r in rows if key in r[:2]])
+    a=res['all']
+    res['macro_correct_share']=sum(res[k]['correct_share'] for k in labels)/3
+    res['meets_screen']=a['coverage']>=.7 and (a['accuracy'] or 0)>=.9 and min(res[k]['correct_share'] for k in labels)>=.75
+    res['autonomous_publication']=False
+    return res
+if __name__=='__main__':
+    if sys.argv[1]=='score':(R/'results.json').write_text(json.dumps(evaluate(),indent=2)+'\n')
+    else:run(sys.argv[1])
